@@ -33,7 +33,7 @@ Currently focused on improving my development skills, Docker and production appl
 ### Tools & DevOps
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,idea,vscode,linux" alt="Docker, Git, GitHub, IntelliJ IDEA, VS Code, Linux" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,idea,vscode,linux" alt="Docker, Git, GitHub, IntelliJ IDEA, VS Code" />
 </p>
 
 ---
