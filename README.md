@@ -69,7 +69,6 @@ Full-stack food ordering application featuring product browsing, shopping cart, 
 ## Currently Learning
 
 - Docker and production deployment
-- Linux server administration
 - Application security
 - Full-stack application architecture
 
