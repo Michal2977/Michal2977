@@ -21,7 +21,7 @@ Currently focused on improving my development skills, Docker and production appl
 ### Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,typescript,javascript,html,css" alt="React, TypeScript, JavaScript, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=react,typescript,html,css" alt="React, TypeScript, HTML, CSS" />
 </p>
 
 ### Database
